@@ -9,9 +9,9 @@ public final class Finnear: Sendable {
     /// Creates a new Finnear client.
     /// - Parameters:
     ///   - apiKey: Your Finnear API key.
-    ///   - baseURL: Custom base URL (defaults to `https://finnear.com`).
+    ///   - baseURL: Custom base URL (defaults to `https://api.finnear.app`).
     ///   - session: Custom URLSession (defaults to `.shared`).
-    public init(apiKey: String, baseURL: URL = URL(string: "https://finnear.com")!, session: URLSession = .shared) {
+    public init(apiKey: String, baseURL: URL = URL(string: "https://api.finnear.app")!, session: URLSession = .shared) {
         self.apiKey = apiKey
         self.baseURL = baseURL
         self.session = session
